@@ -1,0 +1,36 @@
+# Core machine learning libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+
+# Text processing
+nltk>=3.8
+textblob>=0.17.1
+
+# Data visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+wordcloud>=1.9.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Data manipulation and utilities
+tqdm>=4.64.0
+pyyaml>=6.0
+
+# Model persistence
+joblib>=1.2.0
+pickle5>=0.0.12
+
+# Web scraping (for future data collection)
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Kaggle API for dataset download
+kaggle>=1.5.12

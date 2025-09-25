@@ -1,0 +1,17 @@
+# Include base requirements
+-r requirements.txt
+
+# Transformer libraries
+transformers>=4.21.0
+torch>=1.12.0
+tokenizers>=0.13.0
+
+# For GPU support (optional, install manually if needed)
+# torch[cu117] or torch[cu118] - check your CUDA version
+
+# Advanced NLP
+datasets>=2.5.0
+accelerate>=0.21.0
+
+# Model optimization
+sentencepiece>=0.1.97
